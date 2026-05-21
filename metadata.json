@@ -1,0 +1,6 @@
+{
+  "name": "MoodVerse",
+  "description": "A living, breathing emotional universe that evolves with you — part mood tracker, part digital pet, part social planet.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
